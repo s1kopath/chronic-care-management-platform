@@ -1,0 +1,26 @@
+{
+    "name": "chronic-care-management-platform",
+    "version": "1.0.0",
+    "description": "Chronic Care Management Platform with CCM, PCM, APCM, and AWV modules",
+    "main": "server/index.js",
+    "scripts": {
+        "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+        "server:dev": "cd server && npm run dev",
+        "client:dev": "cd client && npm run dev",
+        "build": "cd client && npm run build",
+        "start": "cd server && npm start",
+        "setup": "npm install && cd server && npm install && cd ../client && npm install"
+    },
+    "keywords": [
+        "healthcare",
+        "ccm",
+        "pcm",
+        "chronic-care",
+        "telemedicine"
+    ],
+    "author": "Your Name",
+    "license": "MIT",
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
